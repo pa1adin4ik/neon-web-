@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="860" viewBox="0 0 1280 860">
+<rect width="1280" height="860" fill="#11122f"/>
+<g opacity=".7"><circle cx="360" cy="250" r="130" fill="#4ce6ff"/><circle cx="900" cy="520" r="170" fill="#7dff95"/></g>
+<path d="M120 700C260 500 460 620 620 470 780 320 1000 450 1160 260" fill="none" stroke="#5ee0ff" stroke-width="5"/>
+<text x="120" y="150" fill="#f0f6ff" font-family="Arial" font-size="42" font-weight="700">DELTA SKYLINE</text>
+</svg>

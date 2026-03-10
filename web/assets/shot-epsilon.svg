@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="860" viewBox="0 0 1280 860">
+<rect width="1280" height="860" fill="#0d1733"/>
+<g><rect x="160" y="140" width="960" height="580" rx="24" fill="#142341"/><rect x="220" y="210" width="840" height="120" rx="14" fill="#223862"/><rect x="220" y="360" width="840" height="120" rx="14" fill="#223862"/><rect x="220" y="510" width="420" height="140" rx="14" fill="#223862"/><rect x="660" y="510" width="400" height="140" rx="14" fill="#223862"/></g>
+<circle cx="1040" cy="190" r="32" fill="#3db8ff"/>
+<text x="180" y="190" fill="#edf4ff" font-family="Arial" font-size="40" font-weight="700">EPSILON COMMAND</text>
+</svg>

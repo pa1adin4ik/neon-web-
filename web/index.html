@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neon Rift // Cinematic Interactive Experience</title>
+  <meta name="description" content="Neon Rift is a cinematic game universe prototype with interactive 3D visuals, scroll storytelling, and meaningful product sections." />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div id="webgl-root" aria-hidden="true"></div>
+  <div class="fx-overlay" aria-hidden="true"></div>
+
+  <header class="site-nav">
+    <a class="brand" href="#top">NEON RIFT</a>
+    <nav>
+      <a href="#story">Story</a>
+      <a href="#features">Features</a>
+      <a href="#showcase">Showcase</a>
+      <a href="#technology">Tech</a>
+      <a href="#community">Community</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section" id="hero">
+      <div class="hero-content reveal">
+        <p class="eyebrow">Interactive WebGL Odyssey</p>
+        <h1>Beyond Static Worlds.</h1>
+        <p class="lead">Neon Rift is a multiplayer sci-fi action universe where each season unlocks new zones, AI factions, and live world events.</p>
+        <div class="hero-actions">
+          <button class="btn btn-solid" type="button" data-scroll-target="join">Enter Now</button>
+          <button id="artifactShuffle" class="btn btn-ghost" type="button">Generate AI Artifact</button>
+        </div>
+      </div>
+      <div class="scroll-indicator" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="line"></div>
+      </div>
+    </section>
+
+    <section class="story section" id="story">
+      <div class="section-copy reveal">
+        <p class="eyebrow">Scroll Storytelling</p>
+        <h2>Travel Through The Rift</h2>
+        <p class="lead">The core gameplay loop: scan anomalies, secure sectors, and extract artifacts before hostile AI swarms collapse your route.</p>
+      </div>
+      <div class="story-layout">
+        <div class="story-track">
+          <article class="story-step reveal" data-stage="0">
+            <h3>Phase 01: Recon</h3>
+            <p>Squads deploy to unstable sectors, map dynamic hazards, and collect tactical intel for team strategy.</p>
+          </article>
+          <article class="story-step reveal" data-stage="1">
+            <h3>Phase 02: Breach</h3>
+            <p>Live events trigger AI resistance and environmental mutations. Positioning and timing decide survival.</p>
+          </article>
+          <article class="story-step reveal" data-stage="2">
+            <h3>Phase 03: Extraction</h3>
+            <p>Players route power cores to portals while defending against escalating waves in real-time encounters.</p>
+          </article>
+        </div>
+        <aside class="story-media reveal">
+          <img src="./assets/shot-alpha.svg" alt="Recon zone preview" />
+        </aside>
+      </div>
+    </section>
+
+    <section class="features section" id="features">
+      <div class="section-copy reveal">
+        <p class="eyebrow">Interactive Features</p>
+        <h2>Floating Capability Cards</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card reveal tilt-card" data-depth="0.08">
+          <img class="feature-media" src="./assets/shot-beta.svg" alt="Immersive world systems" />
+          <h3>Immersive Worlds</h3>
+          <p>Planetary biomes evolve every match with weather, visibility shifts, and emergent mission routes.</p>
+        </article>
+        <article class="feature-card reveal tilt-card" data-depth="0.11">
+          <img class="feature-media" src="./assets/shot-gamma.svg" alt="Physics driven combat" />
+          <h3>Real-Time Physics</h3>
+          <p>Projectile travel, impact chains, and destructible elements create high-skill combat scenarios.</p>
+        </article>
+        <article class="feature-card reveal tilt-card" data-depth="0.14">
+          <img class="feature-media" src="./assets/shot-delta.svg" alt="AI mission director" />
+          <h3>AI Driven Gameplay</h3>
+          <p>Adaptive encounter director tunes enemy behavior to squad skill and pace in live sessions.</p>
+        </article>
+        <article class="feature-card reveal tilt-card" data-depth="0.18">
+          <img class="feature-media" src="./assets/shot-epsilon.svg" alt="Next-gen visual stack" />
+          <h3>Next Gen Graphics</h3>
+          <p>Shader-rich materials, volumetric effects, and cinematic post-processing power each scene.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="showcase section" id="showcase">
+      <div class="section-copy reveal">
+        <p class="eyebrow">Showcase</p>
+        <h2>Worlds In Active Development</h2>
+      </div>
+      <div class="showcase-grid">
+        <article class="panel parallax-panel reveal" data-parallax="0.08">
+          <img loading="lazy" src="./assets/shot-alpha.svg" alt="World Seed Alpha preview" />
+          <span>World Seed Alpha</span>
+        </article>
+        <article class="panel parallax-panel reveal" data-parallax="0.12">
+          <img loading="lazy" src="./assets/shot-zeta.svg" alt="Night Protocol preview" />
+          <span>Night Protocol</span>
+        </article>
+        <article class="panel parallax-panel reveal" data-parallax="0.1">
+          <img loading="lazy" src="./assets/shot-gamma.svg" alt="Anomaly Engine preview" />
+          <span>Anomaly Engine</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="technology section" id="technology">
+      <div class="section-copy reveal">
+        <p class="eyebrow">Technology Stack</p>
+        <h2>Built For Real-Time Futures</h2>
+      </div>
+      <div class="tech-layout reveal">
+        <div>
+          <div class="tech-icons">
+            <button class="tech-chip" type="button" data-tech="webgl">WebGL</button>
+            <button class="tech-chip" type="button" data-tech="ai">AI Systems</button>
+            <button class="tech-chip" type="button" data-tech="render">Real-Time Rendering</button>
+            <button class="tech-chip" type="button" data-tech="physics">Physics Engine</button>
+          </div>
+          <article class="tech-brief" id="techBrief">
+            <h3 id="techBriefTitle">WebGL Pipeline</h3>
+            <p id="techBriefText">GPU-accelerated scene composition with dynamic lighting, particles, and real-time camera transitions.</p>
+          </article>
+        </div>
+        <div class="tech-preview">
+          <img id="techPreviewImage" src="./assets/shot-epsilon.svg" alt="Technology preview panel" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section overview" id="overview">
+      <div class="section-copy reveal">
+        <p class="eyebrow">Project Meaning</p>
+        <h2>Why Neon Rift Exists</h2>
+      </div>
+      <div class="info-grid">
+        <article class="info-card reveal">
+          <h3>Player-First Loop</h3>
+          <p>Every season ships with measurable goals: faster onboarding, deeper progression, and less downtime between matches.</p>
+        </article>
+        <article class="info-card reveal">
+          <h3>Creator Economy</h3>
+          <p>Community map tools and event scripting let creators design missions, earn credits, and publish weekly scenarios.</p>
+        </article>
+        <article class="info-card reveal">
+          <h3>Competitive Integrity</h3>
+          <p>Server-authoritative physics, anti-cheat telemetry, and transparent matchmaking metrics ensure fair competition.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="community section" id="community">
+      <div class="section-copy reveal">
+        <p class="eyebrow">Community</p>
+        <h2>Signals From The Network</h2>
+      </div>
+      <div class="community-layout">
+        <div class="counter-grid">
+          <article class="counter-card reveal">
+            <p class="counter" data-target="280000">0</p>
+            <span>Players</span>
+          </article>
+          <article class="counter-card reveal">
+            <p class="counter" data-target="920000">0</p>
+            <span>Downloads</span>
+          </article>
+          <article class="counter-card reveal">
+            <p class="counter" data-target="38000">0</p>
+            <span>Active Matches</span>
+          </article>
+        </div>
+        <aside class="community-feed reveal">
+          <h3>Live Feed</h3>
+          <p><strong>EU Arena:</strong> 4,231 concurrent squads</p>
+          <p><strong>NA East:</strong> Season event starts in 12m</p>
+          <p><strong>Guild Wars:</strong> 1,209 live matches now</p>
+          <button class="btn btn-ghost" type="button" data-scroll-target="join">Join The Beta Queue</button>
+        </aside>
+      </div>
+    </section>
+
+    <section class="cta section" id="cta">
+      <div class="cta-panel reveal">
+        <p class="eyebrow">Ready</p>
+        <h2>Enter The Next Generation of Gaming.</h2>
+        <p>Join the first test wave, explore active zones, and help shape Neon Rift before global release.</p>
+        <div class="hero-actions">
+          <button class="btn btn-solid" type="button" data-scroll-target="join">Join Now</button>
+          <button class="btn btn-ghost" type="button" data-scroll-target="showcase">Explore Universe</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section join" id="join">
+      <div class="join-panel reveal">
+        <div>
+          <p class="eyebrow">Beta Access</p>
+          <h2>Reserve Your Slot</h2>
+          <p class="lead">Get launch updates, closed-beta invites, and monthly development briefings.</p>
+        </div>
+        <form id="joinForm" class="join-form">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Email Address" required />
+          <button class="btn btn-solid" type="submit">Request Invite</button>
+        </form>
+        <p id="joinMessage" class="join-message" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="brand">NEON RIFT</p>
+    <div class="footer-links">
+      <a href="https://x.com" target="_blank" rel="noreferrer">X</a>
+      <a href="https://discord.com" target="_blank" rel="noreferrer">Discord</a>
+      <a href="https://youtube.com" target="_blank" rel="noreferrer">YouTube</a>
+      <a href="#story">Docs</a>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/three@0.161.0/build/three.min.js" defer></script>
+  <script src="./scene.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>

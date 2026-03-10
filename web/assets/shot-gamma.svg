@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="860" viewBox="0 0 1280 860">
+<rect width="1280" height="860" fill="#0c1229"/>
+<g stroke="#2cc8ff" stroke-opacity=".65" fill="none"><path d="M140 760L640 190 1140 760"/><path d="M240 760L640 300 1040 760"/><path d="M340 760L640 390 940 760"/></g>
+<circle cx="640" cy="280" r="120" fill="#5adfff" opacity=".3"/>
+<text x="150" y="165" fill="#e8f1ff" font-family="Arial" font-size="42" font-weight="700">GAMMA NEURAL GRID</text>
+</svg>

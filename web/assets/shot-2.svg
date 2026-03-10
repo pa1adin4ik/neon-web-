@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="860" viewBox="0 0 1280 860">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101a33"/>
+      <stop offset="1" stop-color="#2f1232"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="860" fill="url(#bg)"/>
+  <g opacity="0.9">
+    <rect x="120" y="130" width="1040" height="620" rx="26" fill="#121a2b" stroke="#47e4ff" stroke-opacity="0.55"/>
+    <rect x="180" y="220" width="350" height="260" rx="22" fill="#20324f"/>
+    <rect x="560" y="220" width="540" height="120" rx="16" fill="#18253f"/>
+    <rect x="560" y="370" width="540" height="110" rx="16" fill="#18253f"/>
+    <rect x="560" y="510" width="540" height="150" rx="16" fill="#18253f"/>
+  </g>
+  <circle cx="1010" cy="190" r="46" fill="#36b8ff" opacity="0.7"/>
+  <text x="170" y="190" fill="#e9f2ff" font-family="Arial" font-size="40" font-weight="700">Operations Deck // Preview 02</text>
+</svg>

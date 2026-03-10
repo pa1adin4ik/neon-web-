@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="860" viewBox="0 0 1280 860">
+<rect width="1280" height="860" fill="#0a1025"/>
+<g opacity=".55" stroke="#35d4ff"><path d="M0 100H1280"/><path d="M0 200H1280"/><path d="M0 300H1280"/><path d="M0 400H1280"/><path d="M0 500H1280"/><path d="M0 600H1280"/><path d="M0 700H1280"/></g>
+<path d="M220 620C360 320 860 290 1040 620" fill="none" stroke="#67ffe1" stroke-width="4"/>
+<circle cx="640" cy="430" r="170" fill="#56deff" opacity=".25"/>
+<text x="150" y="165" fill="#edf4ff" font-family="Arial" font-size="42" font-weight="700">ZETA QUANTUM ARCH</text>
+</svg>

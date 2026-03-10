@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="860" viewBox="0 0 1280 860">
+<rect width="1280" height="860" fill="#0a1630"/>
+<rect x="120" y="120" width="1040" height="620" rx="28" fill="#121f3a" stroke="#3fcbff" stroke-opacity=".6"/>
+<rect x="190" y="220" width="300" height="230" rx="18" fill="#25385f"/>
+<rect x="530" y="220" width="560" height="110" rx="16" fill="#1d2d4f"/>
+<rect x="530" y="360" width="560" height="110" rx="16" fill="#1d2d4f"/>
+<rect x="530" y="500" width="560" height="170" rx="16" fill="#1d2d4f"/>
+<text x="170" y="185" fill="#edf4ff" font-family="Arial" font-size="40" font-weight="700">BETA OPS BOARD</text>
+</svg>
